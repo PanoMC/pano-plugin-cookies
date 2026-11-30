@@ -131,7 +131,7 @@
 
 <script>
   import {page} from '@panomc/sdk/svelte';
-  import { _ } from 'svelte-i18n';
+  import { _ } from '@panomc/sdk/utils/language';
 
   const browser = typeof window !== 'undefined';
   const accepted = browser ? localStorage.getItem('pano-cookies-accepted') : true;
